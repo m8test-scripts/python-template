@@ -11,7 +11,7 @@ toolB = ToolB()
 toolB.methodB(_logger)
 
 # 使用 Compose UI 创建界面
-_composeView.create(
+_composeView.setActivityUi(
     # 创建一个垂直方向的布局
     lambda slot: slot.Column(
         lambda column: (
